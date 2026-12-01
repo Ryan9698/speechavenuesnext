@@ -16,7 +16,7 @@ export default function Forms() {
   return (
     <>
       <TransitionWrapper>
-        <div className="container mx-auto p-4 max-w-5xl">
+        <div className="container mx-auto p-4 max-w-4xl">
           <div>
             <h1 className="text-5xl text-gray-800 font-bold mb-12 font-nunito tracking-tight text-center my-20">
               Patient Intake Forms

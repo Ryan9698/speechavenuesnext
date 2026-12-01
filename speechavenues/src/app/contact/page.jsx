@@ -48,8 +48,9 @@ export default function Contact() {
               </h2>
 
               <p className="text-gray-700 mb-2 p-2 text-center">
-                You can reach us at either our Rockledge or Palm Bay office
-                using the contact information below:
+                You can reach us at <span className="font-bold">both</span> our
+                Rockledge or Palm Bay office using the contact information
+                below:
               </p>
               <p className="text-gray-700 mb-2 text-center">
                 <span className="font-bold">Email:</span>{' '}
